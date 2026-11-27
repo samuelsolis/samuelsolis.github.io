@@ -5,7 +5,7 @@ date: 2026-11-27 00:00:00
 ---
 Nací en el 89. Es decir, crecí en los maravillosos años 90.
 
-Los recuerdo maravillosos porque era joven y no tenía más preocupaciones que jugar al fútbol todos los días y que mi amigo Miguel no me tirase muy fuerte los penaltis; porque, seguramente, no lo fueron tanto. Había mucho paro y precariedad laboral, se trabajaba mucho, se cobraba poco y en pesetas y la vida era bastante más plana que ahora y con menos oportunidades. Acceso a cosas como la universidad aún tenían cierta aura de exclusividad (cada vez menos, por suerte), ETA causaba estragos y las regulaciones eran laxas. Muy laxas. Tanto, que dieron lugar a pelotazos urbanísticos enormes que tuvieron su culmen en la crisis del 2008 que, por supuesto, se comieron los millennials como yo.
+Los recuerdo maravillosos, aunque seguramente no lo fueron tanto, pero era joven y no tenía más preocupaciones que jugar al fútbol todos los días y que mi amigo Miguel no me tirase muy fuerte los penaltis. Había mucho paro y precariedad laboral, se trabajaba mucho, se cobraba poco y en pesetas y la vida era bastante más plana que ahora y con menos oportunidades. Acceso a cosas como la universidad aún tenían cierta aura de exclusividad (cada vez menos, por suerte), ETA causaba estragos y las regulaciones eran laxas. Muy laxas. Tanto, que dieron lugar a pelotazos urbanísticos enormes que tuvieron su culmen en la crisis del 2008 que, por supuesto, se comieron los millennials como yo.
 
 Pero no quería hablar de vivienda sino de una de las figuras *entrañables* que había en mi pueblo, de menos de 5 mil habitantes, durante estos fantásticos años 90, Juan el del furgón.
 
