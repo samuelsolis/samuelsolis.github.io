@@ -3,6 +3,17 @@
 # precision (optional): "year" when only the year is known; default shows month and year.
 # thumb (optional): YouTube thumbnail to use instead of hqdefault (hq1, hq2, hq3, maxresdefault).
 
+- id: tsxeYRbq9Vs
+  title: Inteligencia artificial sin artificios
+  event: DrupalCamp Spain 2026
+  kind: Charla
+  minutes: 49
+  date: 2026-11-21
+  description: >-
+    Abrir la caja negra de la IA: qué son una neurona, los parámetros, los
+    tokens y los embeddings, cómo se entrena un modelo y cuándo tienen sentido
+    el fine-tuning o un RAG.
+
 - id: In3wxuzKvqc
   thumb: hq2
   title: El necesario mal del legacy code
