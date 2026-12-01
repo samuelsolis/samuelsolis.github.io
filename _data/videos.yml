@@ -10,9 +10,10 @@
   minutes: 49
   date: 2026-11-21
   description: >-
-    Abrir la caja negra de la IA: qué son una neurona, los parámetros, los
-    tokens y los embeddings, cómo se entrena un modelo y cuándo tienen sentido
-    el fine-tuning o un RAG.
+    ¿Cómo funciona un modelo de IA? Desde la primera neurona y su entrenamiento
+    hasta la predicción del siguiente token. Pasando por todas las capas de
+    redes neuronales, sistema de atención y entrenamiento. Un repaso para
+    entender el sistema que nos está cambiando la vida.
 
 - id: In3wxuzKvqc
   thumb: hq2
